@@ -13,6 +13,7 @@
 * ~~image mapper~~
 
 * doxygen
+* common sql schemas
 * depage-form bug? class "depage-form "
 * on unknown id on edit page > create (also show in title)
 * select band page names (url)
