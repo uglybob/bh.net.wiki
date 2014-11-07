@@ -11,13 +11,14 @@
 * ~~new repository without credentials~~
 * ~~release to github~~
 * ~~image mapper~~
+* ~~back to entity getters and setters (to allow for image uploads) -> nope -> mapper handles images~~
+
 
 * doxygen
 * common sql schemas
 * depage-form bug? class "depage-form "
 * on unknown id on edit page > create (also show in title)
 * select band page names (url)
-* back to entity getters and setters (to allow for image uploads) -> nope -> mapper handles images
 
 * facebook import
 *     updater class
