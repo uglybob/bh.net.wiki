@@ -1,24 +1,24 @@
 ### roadmap/ todo
 
-~~bare repository~~
+* ~~bare repository~~
 
-~~variable page titles~~
+* ~~variable page titles~~
 
-~~favicon~~
+* ~~favicon~~
 
-~~save band info~~
+* ~~save band info~~
 
-~~edit links in directory~~
+* ~~edit links in directory~~
 
-~~implement "delete" on edit page~~
+* ~~implement "delete" on edit page~~
 
-~~"create link" on directory page~~
+* ~~"create link" on directory page~~
 
-~~separate content from cms~~
+* ~~separate content from cms~~
 
-~~new repository without credentials~~
+* ~~new repository without credentials~~
 
-~~release to github~~
+* ~~release to github~~
 
 doxygen
 depage-form bug? class "depage-form "
