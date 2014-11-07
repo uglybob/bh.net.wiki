@@ -90,7 +90,7 @@
 * event countdown (automatic)
 * remember locations
 * maps link on event page
-* events at venue (passed and future) (list "least frequently played" venues) / (query engine!!!!!!?)
+* events at venue (past and future) (list "least frequently played" venues) / (query engine!!!!!!?)
 * person availability, calculated by band calendar
 * kontaktformular
 * tweet news and concerts
