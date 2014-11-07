@@ -72,7 +72,7 @@
 * responsive css
 * automated backup
 
-### 3.1
+### 3.1 ...
 
 * band news
 * printable kalender page (pdf)
