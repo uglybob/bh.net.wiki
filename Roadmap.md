@@ -12,9 +12,9 @@
 * ~~release to github~~
 * ~~image mapper~~
 * ~~back to entity getters and setters (to allow for image uploads) -> nope -> mapper handles images~~
+* ~~doxygen~~
 
 
-* doxygen
 * common sql schemas
 * depage-form bug? class "depage-form "
 * on unknown id on edit page > create (also show in title)
