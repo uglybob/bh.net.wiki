@@ -21,46 +21,46 @@
 * select band page names (url)
 
 * facebook import
-*     updater class
-*     pick bands (load events from facebook)
-*     import
-*         event
-*             picture
-*             updated time
-*         venue
-*             address
-*             link
-*         band
-*             updated time
-*     cron
-*     image title import
-* pages
-*     backend
-*         event checkbox (facebook update)
-*     login
-*     homepage event view
-*         filter events (hide passed events)
-*         sort home events by date
-*     band page
-*     impreѕsum
-*     about page
-*     piwik
-* database
-*     $stmt->bindParam(':id', $_POST['id'], PDO::PARAM_INT);
-*     save last person/actor to touch object
-*     link events to bands
+  *     updater class
+  *     pick bands (load events from facebook)
+  *     import
+    *         event
+      *             picture
+      *             updated time
+    *         venue
+      *             address
+      *             link
+    *         band
+    *             updated time
+  *     cron
+  *     image title import
+  * pages
+    *     backend
+      *         event checkbox (facebook update)
+    *     login
+    *     homepage event view
+      *         filter events (hide passed events)
+      *         sort home events by date
+    *     band page
+    *     impreѕsum
+    *     about page
+    *     piwik
+  * database
+    *     $stmt->bindParam(':id', $_POST['id'], PDO::PARAM_INT);
+    *     save last person/actor to touch object
+  *     link events to bands
 * html
-*     image alt
-*     band menu
-*     format links, email addresses etc.
-*     main menu
-*     fade shortInfo
-*     link fade on mouseover
-*     email obfuscation
-*     home-link
-*     omit duplicate emails
-*     force white background
-*     german date format
+  *     image alt
+  *     band menu
+  *     format links, email addresses etc.
+  *     main menu
+  *     fade shortInfo
+  *     link fade on mouseover
+  *     email obfuscation
+  *     home-link
+  *     omit duplicate emails
+  *     force white background
+  *     german date format
 
 ### 3.0 LIVE !!! YAY !!!
 
