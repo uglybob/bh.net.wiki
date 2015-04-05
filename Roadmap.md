@@ -19,6 +19,7 @@
 * depage-form bug? class "depage-form "
 * on unknown id on edit page > create (also show in title)
 * select band page names (url)
+* parent exception class
 
 * facebook import
   *     updater class
