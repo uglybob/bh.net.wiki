@@ -18,6 +18,7 @@
 
 * field class for mapper
 * move specific edit page logic to specific mappers
+* pass attributes as arrays to html::methods
 * common sql schemas
 * depage-form bug? class "depage-form "
 * select band page names (url)
