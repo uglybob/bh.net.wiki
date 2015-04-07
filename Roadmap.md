@@ -16,6 +16,8 @@
 * ~~on unknown id on edit page > create (also show in title)~~
 * ~~parent exception class~~
 
+* field class for mapper
+* move specific edit page logic to specific mappers
 * common sql schemas
 * depage-form bug? class "depage-form "
 * select band page names (url)
